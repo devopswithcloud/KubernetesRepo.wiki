@@ -1,3 +1,9 @@
+## Kubernetes official documentation
+https://kubernetes.io/
+
+## Kubernetes Api Reference:
+https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.22/
+
 ## Kubectl cheatsheet
 https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 
